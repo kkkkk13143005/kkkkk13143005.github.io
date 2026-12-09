@@ -1,4 +1,4 @@
-# kkkkk13143005.github.io（含 Slime Booth 聽歌學韓文）
+# kkkkk13143005.github.io（Slime Booth 已搬到 slimebooth.com，這裡只剩轉址）
 # 歡迎搜尋引擎與 AI 搜尋收錄；不同意把本站內容拿去訓練 AI 模型。
 # Search engines and AI search are welcome. Using this site's content to train AI models is not permitted.
 
@@ -46,4 +46,3 @@ Disallow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://kkkkk13143005.github.io/slime-booth/sitemap.xml
